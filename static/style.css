@@ -1,0 +1,19 @@
+body { background: #111; color: #eee; font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; }
+.container { max-width: 900px; margin: auto; padding: 20px; }
+header h1 { text-align:center; color:#ff4b5c; margin-bottom:5px; }
+header p { text-align:center; color:#ccc; margin-bottom:30px; }
+.card { background:#222; padding:20px; border-radius:12px; margin-bottom:30px; box-shadow:0 5px 15px rgba(0,0,0,0.5); }
+.row { display:flex; flex-direction:column; margin-bottom:15px; }
+input, select { padding:8px; border-radius:6px; border:none; background:#333; color:#fff; }
+input:focus, select:focus { outline: 2px solid #ff4b5c; }
+button.btn.primary { background:#ff4b5c; color:#fff; border:none; padding:10px; border-radius:6px; cursor:pointer; transition: all 0.3s ease; }
+button.btn.primary:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(255,75,92,0.5); }
+#heartContainer { text-align:center; margin-top:20px; }
+.heart { font-size:80px; display:inline-block; animation: beat 1s infinite; }
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.2); }
+  50% { transform: scale(1); }
+  75% { transform: scale(1.2); }
+}
+footer { text-align:center; color:#888; margin-top:40px; }
